@@ -1,0 +1,122 @@
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+  
+      body {
+        font-family:  Verdana;
+        line-height: 1.6;
+        background-color: green;
+        color: grey;
+      }
+  
+      .header {
+        background: #222;
+        color: #fff;
+        text-align: center;
+        padding: 2rem 1rem;
+      }
+      .navbar {
+        background:grey;
+        padding: 0.5rem ;
+      }
+  
+      .nav-links {
+        display: flex; 
+        justify-content: space-around;
+        max-width: 1000px;
+      }
+  
+      .nav-links li {
+        margin: 0.3rem;
+      }
+  
+      .nav-links a {
+        color:white;
+        padding: 0.5rem 1rem;
+        border-radius: 4px;
+      }
+  
+      .nav-links a:hover {
+        background: grey;
+      }
+
+      .main-layout {
+        display: grid;
+        grid-template-columns: 1fr 300px; 
+        gap: 1.5rem;
+        max-width: 1200px;
+        margin: 1.5rem auto;
+        padding: 0 1rem;
+      }
+  
+      .content {
+        background: #fff;
+        padding: 1.5rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      }
+  
+      .sidebar {
+        background: #f0f0f0;
+        padding: 1.2rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      }
+
+      .block-container {
+        display: flex;
+        gap: 1rem;
+        margin-top: 1.5rem;
+        flex-wrap: wrap;
+      }
+  
+      .block{
+        flex: 1 1 200px;
+        background: #fff;
+        border: 1px solid grey;
+        padding: 1.2rem;
+        text-align: center;
+        border-radius: 8px;
+        
+      }
+      .footer {
+        background: #222;
+        color: #fff;
+        text-align: center;
+        padding: 1.2rem;
+        margin-top: 2rem;
+        font-size: 0.9rem;
+      }
+
+  
+      /* Tablet */
+      @media (max-width: 900px) {
+        .main-layout {
+          grid-template-columns: 2fr 1fr;
+        }
+      }
+  
+      /* Mobile */
+      @media (max-width: 600px) {
+        .main-layout {
+          grid-template-columns: 1fr; 
+        }
+  
+        .sidebar {
+          margin-top: 1rem;
+        }
+  
+        .nav-links {
+          flex-direction: column;
+          align-items: center;
+        }
+  
+        .nav-links a {
+          display: block;
+          width: 100%;
+          text-align: center;
+        }
+      }
